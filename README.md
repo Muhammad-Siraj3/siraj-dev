@@ -6,7 +6,7 @@ It is a static site: plain HTML, CSS and one small JavaScript file. No build ste
 ## Links
 
 - GitHub: https://github.com/Muhammad-Siraj3/siraj-dev
-- Live on Vercel: https://siraj-dev.vercel.app
+- Live on Vercel: https://sirajdev.vercel.app
 - Live on Freebuff Sites: https://muhammad-siraj-profile-4g6kbv.freebuff.site/
 
 ## Files
@@ -16,7 +16,7 @@ It is a static site: plain HTML, CSS and one small JavaScript file. No build ste
 - `script.js` — smooth scroll, nav highlight and the contact form. Optional; the page still works with JavaScript off.
 - `README.md` — this file.
 
-These three files are the whole site. Vercel serves them from the repo root.
+These three files are the whole site. Vercel serves them from the root of the site.
 
 ## Run it locally
 
@@ -40,8 +40,11 @@ git commit -m "Describe the change"
 git push
 ```
 
-Vercel is linked to this repo. A push to `main` starts a new production deploy by itself, in about a minute.
-Watch it on the Vercel project page. The link stays the same.
+A push to `main` does **not** deploy by itself yet. The Vercel project `siraj-dev` is not linked
+to this GitHub repo, so the live site and this repo can drift apart.
+To put a change live now, upload `index.html`, `styles.css` and `script.js` to the Vercel project
+and deploy them to production. The address stays the same.
+When the repo is linked in Vercel, a push to `main` will start a production deploy by itself.
 
 To publish the same change on the Freebuff Sites copy, copy the three files into `_site/` and
 deploy `manifest.json` again. Those deploy files stay on the local machine and are not in this repo.
@@ -50,8 +53,9 @@ deploy `manifest.json` again. Those deploy files stay on the local machine and a
 
 - Framework preset: none (other).
 - Build command: none.
-- Output directory: the repo root.
-- Production branch: `main`.
+- Output directory: the site root.
+- Production URL: https://sirajdev.vercel.app
+- Production branch: `main` (only after the repo is linked).
 
 ## Content rules
 
