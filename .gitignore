@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+
+# Local copy used to publish on Freebuff Sites, and its deploy files.
+_site/
+manifest.json
+worker.js
+
+# Screenshots taken while checking the design.
+*.png
